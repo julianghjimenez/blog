@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="libros.xsl"?>
+<catalogo>
+  <libro id="L001">
+    <titulo>Percy Jackson y el ladrón del rayo</titulo>
+    <autor>Rick Riordan</autor>
+    <anio>2005</anio>
+    <genero>Fantasía / Mitología</genero>
+    <estado>pendiente</estado>
+    <valoracion>0</valoracion>
+    <descripcion>Una aventura en la que Percy descubre que los mitos griegos siguen muy presentes en el mundo actual.</descripcion>
+    <portada>https://covers.openlibrary.org/b/isbn/978078683</portada>
+  </libro>
+  <libro id="L002">
+    <titulo>Roma soy yo</titulo>
+    <autor>Santiago Posteguillo</autor>
+    <anio>2022</anio>
+    <genero>Novela histórica</genero>
+    <estado>pendiente</estado>
+    <valoracion>0</valoracion>
+    <descripcion>Novela histórica sobre los primeros años de Julio César y su ascenso en la Roma antigua.</descripcion>
+  </libro>
+  <libro id="L003">
+    <titulo>Momo</titulo>
+    <autor>Michael Ende</autor>
+    <anio>1973</anio>
+    <genero>Fantasía</genero>
+    <estado>pendiente</estado>
+    <valoracion>0</valoracion>
+    <descripcion>Una niña muy especial se enfrenta a los hombres grises, que roban el tiempo de las personas.</descripcion>
+  </libro>
+  <libro id="L004">
+    <titulo>Dune</titulo>
+    <autor>Frank Herbert</autor>
+    <anio>1965</anio>
+    <genero>Ciencia ficción</genero>
+    <estado>pendiente</estado>
+    <valoracion>0</valoracion>
+    <descripcion>Intrigas políticas, ecología y destino se entrelazan en el desértico planeta Arrakis.</descripcion>
+  </libro>
+  <libro id="L005">
+    <titulo>It (Eso)</titulo>
+    <autor>Stephen King</autor>
+    <anio>1986</anio>
+    <genero>Terror</genero>
+    <estado>pendiente</estado>
+    <valoracion>0</valoracion>
+    <descripcion>Un grupo de amigos se enfrenta a una presencia aterradora que habita en Derry.</descripcion>
+  </libro>
+  <libro id="L006">
+    <titulo>El resplandor</titulo>
+    <autor>Stephen King</autor>
+    <anio>1977</anio>
+    <genero>Terror psicológico</genero>
+    <estado>pendiente</estado>
+    <valoracion>0</valoracion>
+    <descripcion>Una familia pasa el invierno en un hotel aislado donde comienzan a suceder cosas inquietantes.</descripcion>
+  </libro>
+  <libro id="L007">
+    <titulo>Romeo y Julieta</titulo>
+    <autor>William Shakespeare</autor>
+    <anio>1597</anio>
+    <genero>Tragedia</genero>
+    <estado>pendiente</estado>
+    <valoracion>0</valoracion>
+    <descripcion>La historia de dos jóvenes enamorados pertenecientes a familias enfrentadas.</descripcion>
+  </libro>
+  <libro id="L008">
+    <titulo>Hamlet</titulo>
+    <autor>William Shakespeare</autor>
+    <anio>1603</anio>
+    <genero>Tragedia</genero>
+    <estado>pendiente</estado>
+    <valoracion>0</valoracion>
+    <descripcion>Un príncipe de Dinamarca busca la verdad sobre la muerte de su padre y la traición en la corte.</descripcion>
+  </libro>
+  <libro id="L009">
+    <titulo>El universo en tu bolsillo</titulo>
+    <autor>Marcus Chown</autor>
+    <anio>2019</anio>
+    <genero>Divulgación científica</genero>
+    <estado>pendiente</estado>
+    <valoracion>0</valoracion>
+    <descripcion>Una introducción amena a grandes preguntas sobre la ciencia, la vida y el cosmos.</descripcion>
+  </libro>
+</catalogo>
